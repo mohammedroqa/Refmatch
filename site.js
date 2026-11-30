@@ -1,3 +1,6 @@
+// Remove the retired Evaluation Lab call-to-action from the landing page.
+document.querySelector('.hero-actions a[href="demo/eval.html"]')?.remove();
+
 /** Landing-page navigation, film playback, and historical what-if preview. */
 const menu = document.querySelector('.menu-toggle');
 const nav = document.querySelector('#site-nav');
